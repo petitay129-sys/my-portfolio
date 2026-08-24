@@ -29,7 +29,7 @@ export default function About() {
           <div className="card">
             <h2>Education</h2>
             <h3>Bachelor's Degree in Computer Science</h3>
-            <p>Current College / University</p>
+            <p>University of Cabuyao / University</p>
             <p>2024 – Present</p>
   
             <h3>Relevant Coursework</h3>
