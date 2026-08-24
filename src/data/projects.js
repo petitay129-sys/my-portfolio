@@ -31,22 +31,4 @@ export const projects = [
       details: '',
       link: 'https://github.com/potatomato-commits/SpellBookManagementSystem.git',
     },
-    {
-      id: 5,
-      title: 'Personal Budget Tracker',
-      description:
-        'A budget tracking application for recording income and expenses and monitoring personal spending.',
-      technologies: ['React', 'JavaScript', 'CSS'],
-      details:
-        'This project focuses on handling user input, updating application state, and calculating totals dynamically. It demonstrates how React can be used to build practical productivity applications.',
-    },
-    {
-      id: 6,
-      title: 'Library Management System',
-      description:
-        'A basic library management interface for displaying books and their availability.',
-      technologies: ['React', 'JavaScript', 'CSS'],
-      details:
-        'The Library Management System was designed as a practice project for organizing data and creating reusable components. It demonstrates dynamic rendering and basic user interaction.',
-    },
   ];
